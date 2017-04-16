@@ -1,4 +1,4 @@
-**Bem-vindo ao wiki phreeze-pt-br!**
+**Bem-vindo ao wiki phreeze pt-br!**
 
 ***
 

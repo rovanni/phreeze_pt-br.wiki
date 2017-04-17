@@ -8,4 +8,5 @@ Depois que a aplicação for criada, a pagina home, e as paginas de erro também
 Os botões da pagina home já foram traduzidos, mas das paginas construídas ainda esta em inglês.
 A tradução continua em andamento e precisa de contribuições de usuários! Sinta-se à vontade para ajudar e enviar mais traduções.
 
+Link da versão original do Phreeze em Inglês: https://github.com/jasonhinkle/phreeze
 ***
